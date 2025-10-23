@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Zaiets.RateLimiter</id>
+    <version>1.0.0</version>
+    <authors>Vladyslav Zaiets</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://sarmkadan.com/</projectUrl>
+    <description>Token bucket and sliding window rate limiter for .NET - per-client, distributed, middleware</description>
+    <releaseNotes>Initial release: token bucket, sliding window, fixed window, distributed (IDistributedCache), ASP.NET Core middleware.</releaseNotes>
+    <copyright>Copyright (c) 2025 Vladyslav Zaiets</copyright>
+    <tags>rate-limiter throttling api middleware token-bucket sliding-window</tags>
+    <repository type="git" url="https://github.com/Sarmkadan/Zaiets.RateLimiter" />
+    <dependencies>
+      <group targetFramework="net10.0" />
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net10.0">
+        <frameworkReference name="Microsoft.AspNetCore.App" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="/tmp/nuget-packages/Zaiets.RateLimiter/bin/Release/net10.0/Zaiets.RateLimiter.dll" target="lib/net10.0/Zaiets.RateLimiter.dll" />
+    <file src="/tmp/nuget-packages/Zaiets.RateLimiter/README.md" target="/README.md" />
+  </files>
+</package>

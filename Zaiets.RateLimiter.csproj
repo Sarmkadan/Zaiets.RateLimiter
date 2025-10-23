@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>Zaiets.RateLimiter</RootNamespace>
+    <AssemblyName>Zaiets.RateLimiter</AssemblyName>
+
+    <!-- NuGet metadata -->
+    <PackageId>Zaiets.RateLimiter</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Vladyslav Zaiets</Authors>
+    <Description>Token bucket and sliding window rate limiter for .NET - per-client, distributed, middleware</Description>
+    <PackageTags>rate-limiter throttling api middleware token-bucket sliding-window</PackageTags>
+    <PackageProjectUrl>https://sarmkadan.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Sarmkadan/Zaiets.RateLimiter</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Copyright>Copyright (c) 2025 Vladyslav Zaiets</Copyright>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <PackageReleaseNotes>Initial release: token bucket, sliding window, fixed window, distributed (IDistributedCache), ASP.NET Core middleware.</PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

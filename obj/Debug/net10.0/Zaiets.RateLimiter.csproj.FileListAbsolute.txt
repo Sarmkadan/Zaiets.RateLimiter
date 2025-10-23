@@ -1,0 +1,11 @@
+/tmp/nuget-packages/Zaiets.RateLimiter/bin/Debug/net10.0/Zaiets.RateLimiter.deps.json
+/tmp/nuget-packages/Zaiets.RateLimiter/bin/Debug/net10.0/Zaiets.RateLimiter.dll
+/tmp/nuget-packages/Zaiets.RateLimiter/bin/Debug/net10.0/Zaiets.RateLimiter.pdb
+/tmp/nuget-packages/Zaiets.RateLimiter/obj/Debug/net10.0/Zaiets.RateLimiter.GeneratedMSBuildEditorConfig.editorconfig
+/tmp/nuget-packages/Zaiets.RateLimiter/obj/Debug/net10.0/Zaiets.RateLimiter.AssemblyInfoInputs.cache
+/tmp/nuget-packages/Zaiets.RateLimiter/obj/Debug/net10.0/Zaiets.RateLimiter.AssemblyInfo.cs
+/tmp/nuget-packages/Zaiets.RateLimiter/obj/Debug/net10.0/Zaiets.RateLimiter.csproj.CoreCompileInputs.cache
+/tmp/nuget-packages/Zaiets.RateLimiter/obj/Debug/net10.0/Zaiets.RateLimiter.dll
+/tmp/nuget-packages/Zaiets.RateLimiter/obj/Debug/net10.0/refint/Zaiets.RateLimiter.dll
+/tmp/nuget-packages/Zaiets.RateLimiter/obj/Debug/net10.0/Zaiets.RateLimiter.pdb
+/tmp/nuget-packages/Zaiets.RateLimiter/obj/Debug/net10.0/ref/Zaiets.RateLimiter.dll
